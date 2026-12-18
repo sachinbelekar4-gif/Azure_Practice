@@ -11,6 +11,10 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'ADLS_Csv_file_Source_to_Desti_B'"
 		},
+		"Abrar2_AzureSqlDatabaseLS_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'Abrar2_AzureSqlDatabaseLS'"
+		},
 		"Aditi_AzureDataLakeStorageLS_accountKey": {
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'Aditi_AzureDataLakeStorageLS'"
@@ -30,6 +34,10 @@
 		"AzureBlobStorage1_connectionString": {
 			"type": "secureString",
 			"metadata": "Secure string for 'connectionString' of 'AzureBlobStorage1'"
+		},
+		"AzureDataLakeStorage1_divya_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'AzureDataLakeStorage1_divya'"
 		},
 		"AzureDataLakeStorageLS_accountKey": {
 			"type": "secureString",
@@ -51,33 +59,21 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'connectionString' of 'CopySQLfromBlob'"
 		},
-		"LS_Azure_Sql_Database_Copy_password": {
-			"type": "secureString",
-			"metadata": "Secure string for 'password' of 'LS_Azure_Sql_Database_Copy'"
-		},
-		"Manoj_AzureDataLakeStorageLS_accountKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'Manoj_AzureDataLakeStorageLS'"
-		},
-		"Prateek_AzureDataLakeStorage_accountKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'Prateek_AzureDataLakeStorage'"
-		},
-		"Shailesh_Azure_sql_db_copy_password": {
-			"type": "secureString",
-			"metadata": "Secure string for 'password' of 'Shailesh_Azure_sql_db_copy'"
-		},
-		"abrar_AzureDataLakeStorage1LS_accountKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'abrar_AzureDataLakeStorage1LS'"
-		},
-		"mukund_AzureDataLakeStorageLS_accountKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'mukund_AzureDataLakeStorageLS'"
-		},
 		"ADLS_Csv_file_Source_to_Desti_B_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"Abrar2_AzureSqlDatabaseLS_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver001.database.windows.net"
+		},
+		"Abrar2_AzureSqlDatabaseLS_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"Abrar2_AzureSqlDatabaseLS_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
 		},
 		"Aditi_AzureDataLakeStorageLS_properties_typeProperties_url": {
 			"type": "string",
@@ -95,6 +91,10 @@
 			"type": "string",
 			"defaultValue": "dbadmin"
 		},
+		"Aditi_RestServiceLS_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://jsonplaceholder.typicode.com/"
+		},
 		"Ambica_AzuresqldatabaseLS_properties_typeProperties_server": {
 			"type": "string",
 			"defaultValue": "mydevserver001.database.windows.net"
@@ -108,6 +108,10 @@
 			"defaultValue": "dbadmin"
 		},
 		"Ambica_adlsgen_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage1_divya_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
 		},
@@ -154,46 +158,6 @@
 		"AzureSqlDatabaseLSEveningBatch_properties_typeProperties_userName": {
 			"type": "string",
 			"defaultValue": "dbadmin"
-		},
-		"LS_Azure_Sql_Database_Copy_properties_typeProperties_server": {
-			"type": "string",
-			"defaultValue": "mydevserver001.database.windows.net"
-		},
-		"LS_Azure_Sql_Database_Copy_properties_typeProperties_database": {
-			"type": "string",
-			"defaultValue": "adventureworks"
-		},
-		"LS_Azure_Sql_Database_Copy_properties_typeProperties_userName": {
-			"type": "string",
-			"defaultValue": "dbadmin"
-		},
-		"Manoj_AzureDataLakeStorageLS_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://storageaccount689.dfs.core.windows.net"
-		},
-		"Prateek_AzureDataLakeStorage_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
-		},
-		"Shailesh_Azure_sql_db_copy_properties_typeProperties_server": {
-			"type": "string",
-			"defaultValue": "mydevserver001.database.windows.net"
-		},
-		"Shailesh_Azure_sql_db_copy_properties_typeProperties_database": {
-			"type": "string",
-			"defaultValue": "adventureworks"
-		},
-		"Shailesh_Azure_sql_db_copy_properties_typeProperties_userName": {
-			"type": "string",
-			"defaultValue": "dbadmin"
-		},
-		"abrar_AzureDataLakeStorage1LS_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
-		},
-		"mukund_AzureDataLakeStorageLS_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
 		}
 	},
 	"variables": {
@@ -221,6 +185,30 @@
 				},
 				"annotations": [],
 				"lastPublishTime": "2026-11-26T02:10:34Z"
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/pipeline4')]",
+			"type": "Microsoft.DataFactory/factories/pipelines",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"activities": [
+					{
+						"name": "Wait1",
+						"type": "Wait",
+						"dependsOn": [],
+						"userProperties": [],
+						"typeProperties": {
+							"waitTimeInSeconds": 1
+						}
+					}
+				],
+				"policy": {
+					"elapsedTimeMetric": {}
+				},
+				"annotations": [],
+				"lastPublishTime": "2026-12-04T15:05:32Z"
 			},
 			"dependsOn": []
 		},
@@ -262,6 +250,54 @@
 			"dependsOn": []
 		},
 		{
+			"name": "[concat(parameters('factoryName'), '/wait_activity')]",
+			"type": "Microsoft.DataFactory/factories/pipelines",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"activities": [
+					{
+						"name": "Wait1",
+						"type": "Wait",
+						"dependsOn": [],
+						"userProperties": [],
+						"typeProperties": {
+							"waitTimeInSeconds": 10
+						}
+					}
+				],
+				"policy": {
+					"elapsedTimeMetric": {}
+				},
+				"annotations": [],
+				"lastPublishTime": "2026-12-16T11:29:05Z"
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/wait_pipeline')]",
+			"type": "Microsoft.DataFactory/factories/pipelines",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"activities": [
+					{
+						"name": "Wait1",
+						"type": "Wait",
+						"dependsOn": [],
+						"userProperties": [],
+						"typeProperties": {
+							"waitTimeInSeconds": 10
+						}
+					}
+				],
+				"policy": {
+					"elapsedTimeMetric": {}
+				},
+				"annotations": [],
+				"lastPublishTime": "2026-11-28T07:14:23Z"
+			},
+			"dependsOn": []
+		},
+		{
 			"name": "[concat(parameters('factoryName'), '/ADLS_Csv_file_Source_to_Desti_B')]",
 			"type": "Microsoft.DataFactory/factories/linkedServices",
 			"apiVersion": "2018-06-01",
@@ -273,6 +309,28 @@
 					"accountKey": {
 						"type": "SecureString",
 						"value": "[parameters('ADLS_Csv_file_Source_to_Desti_B_accountKey')]"
+					}
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/Abrar2_AzureSqlDatabaseLS')]",
+			"type": "Microsoft.DataFactory/factories/linkedServices",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"annotations": [],
+				"type": "AzureSqlDatabase",
+				"typeProperties": {
+					"server": "[parameters('Abrar2_AzureSqlDatabaseLS_properties_typeProperties_server')]",
+					"database": "[parameters('Abrar2_AzureSqlDatabaseLS_properties_typeProperties_database')]",
+					"encrypt": "mandatory",
+					"trustServerCertificate": false,
+					"authenticationType": "SQL",
+					"userName": "[parameters('Abrar2_AzureSqlDatabaseLS_properties_typeProperties_userName')]",
+					"password": {
+						"type": "SecureString",
+						"value": "[parameters('Abrar2_AzureSqlDatabaseLS_password')]"
 					}
 				}
 			},
@@ -313,6 +371,21 @@
 						"type": "SecureString",
 						"value": "[parameters('Aditi_AzureSqlDatabaseLS_password')]"
 					}
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/Aditi_RestServiceLS')]",
+			"type": "Microsoft.DataFactory/factories/linkedServices",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"annotations": [],
+				"type": "RestService",
+				"typeProperties": {
+					"url": "[parameters('Aditi_RestServiceLS_properties_typeProperties_url')]",
+					"enableServerCertificateValidation": true,
+					"authenticationType": "Anonymous"
 				}
 			},
 			"dependsOn": []
@@ -365,6 +438,23 @@
 				"type": "AzureBlobStorage",
 				"typeProperties": {
 					"connectionString": "[parameters('AzureBlobStorage1_connectionString')]"
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/AzureDataLakeStorage1_divya')]",
+			"type": "Microsoft.DataFactory/factories/linkedServices",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"annotations": [],
+				"type": "AzureBlobFS",
+				"typeProperties": {
+					"url": "[parameters('AzureDataLakeStorage1_divya_properties_typeProperties_url')]",
+					"accountKey": {
+						"type": "SecureString",
+						"value": "[parameters('AzureDataLakeStorage1_divya_accountKey')]"
+					}
 				}
 			},
 			"dependsOn": []
@@ -474,118 +564,6 @@
 				"type": "AzureMySql",
 				"typeProperties": {
 					"connectionString": "[parameters('CopySQLfromBlob_connectionString')]"
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/LS_Azure_Sql_Database_Copy')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureSqlDatabase",
-				"typeProperties": {
-					"server": "[parameters('LS_Azure_Sql_Database_Copy_properties_typeProperties_server')]",
-					"database": "[parameters('LS_Azure_Sql_Database_Copy_properties_typeProperties_database')]",
-					"encrypt": "mandatory",
-					"trustServerCertificate": true,
-					"authenticationType": "SQL",
-					"userName": "[parameters('LS_Azure_Sql_Database_Copy_properties_typeProperties_userName')]",
-					"password": {
-						"type": "SecureString",
-						"value": "[parameters('LS_Azure_Sql_Database_Copy_password')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/Manoj_AzureDataLakeStorageLS')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureBlobFS",
-				"typeProperties": {
-					"url": "[parameters('Manoj_AzureDataLakeStorageLS_properties_typeProperties_url')]",
-					"accountKey": {
-						"type": "SecureString",
-						"value": "[parameters('Manoj_AzureDataLakeStorageLS_accountKey')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/Prateek_AzureDataLakeStorage')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureBlobFS",
-				"typeProperties": {
-					"url": "[parameters('Prateek_AzureDataLakeStorage_properties_typeProperties_url')]",
-					"accountKey": {
-						"type": "SecureString",
-						"value": "[parameters('Prateek_AzureDataLakeStorage_accountKey')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/Shailesh_Azure_sql_db_copy')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureSqlDatabase",
-				"typeProperties": {
-					"server": "[parameters('Shailesh_Azure_sql_db_copy_properties_typeProperties_server')]",
-					"database": "[parameters('Shailesh_Azure_sql_db_copy_properties_typeProperties_database')]",
-					"encrypt": "mandatory",
-					"trustServerCertificate": true,
-					"authenticationType": "SQL",
-					"userName": "[parameters('Shailesh_Azure_sql_db_copy_properties_typeProperties_userName')]",
-					"password": {
-						"type": "SecureString",
-						"value": "[parameters('Shailesh_Azure_sql_db_copy_password')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/abrar_AzureDataLakeStorage1LS')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureBlobFS",
-				"typeProperties": {
-					"url": "[parameters('abrar_AzureDataLakeStorage1LS_properties_typeProperties_url')]",
-					"accountKey": {
-						"type": "SecureString",
-						"value": "[parameters('abrar_AzureDataLakeStorage1LS_accountKey')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/mukund_AzureDataLakeStorageLS')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureBlobFS",
-				"typeProperties": {
-					"url": "[parameters('mukund_AzureDataLakeStorageLS_properties_typeProperties_url')]",
-					"accountKey": {
-						"type": "SecureString",
-						"value": "[parameters('mukund_AzureDataLakeStorageLS_accountKey')]"
-					}
 				}
 			},
 			"dependsOn": []

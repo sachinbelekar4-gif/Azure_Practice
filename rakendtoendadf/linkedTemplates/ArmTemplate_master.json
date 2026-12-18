@@ -11,6 +11,10 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'ADLS_Csv_file_Source_to_Desti_B'"
 		},
+		"Abrar2_AzureSqlDatabaseLS_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'Abrar2_AzureSqlDatabaseLS'"
+		},
 		"Aditi_AzureDataLakeStorageLS_accountKey": {
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'Aditi_AzureDataLakeStorageLS'"
@@ -30,6 +34,10 @@
 		"AzureBlobStorage1_connectionString": {
 			"type": "secureString",
 			"metadata": "Secure string for 'connectionString' of 'AzureBlobStorage1'"
+		},
+		"AzureDataLakeStorage1_divya_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'AzureDataLakeStorage1_divya'"
 		},
 		"AzureDataLakeStorageLS_accountKey": {
 			"type": "secureString",
@@ -51,29 +59,81 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'connectionString' of 'CopySQLfromBlob'"
 		},
+		"GuruLSAzureSqlDB_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'GuruLSAzureSqlDB'"
+		},
+		"Guru_ADLS_LS_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'Guru_ADLS_LS'"
+		},
+		"Kuldip_AzureDataLakeStorage_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'Kuldip_AzureDataLakeStorage'"
+		},
+		"LS_AzureSqlDatabase_h_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_AzureSqlDatabase_h'"
+		},
 		"LS_Azure_Sql_Database_Copy_password": {
 			"type": "secureString",
 			"metadata": "Secure string for 'password' of 'LS_Azure_Sql_Database_Copy'"
+		},
+		"LS_Kuldip_SQL_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_Kuldip_SQL'"
+		},
+		"LS_SHIRSB_Sql_server_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_SHIRSB_Sql_server'"
 		},
 		"Manoj_AzureDataLakeStorageLS_accountKey": {
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'Manoj_AzureDataLakeStorageLS'"
 		},
+		"Manoj_AzureSqlDatabaseLS_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'Manoj_AzureSqlDatabaseLS'"
+		},
 		"Prateek_AzureDataLakeStorage_accountKey": {
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'Prateek_AzureDataLakeStorage'"
+		},
+		"PrtSqlServer_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'PrtSqlServer'"
 		},
 		"Shailesh_Azure_sql_db_copy_password": {
 			"type": "secureString",
 			"metadata": "Secure string for 'password' of 'Shailesh_Azure_sql_db_copy'"
 		},
+		"Shailesh_SHIR_LS_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'Shailesh_SHIR_LS'"
+		},
 		"abrar_AzureDataLakeStorage1LS_accountKey": {
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'abrar_AzureDataLakeStorage1LS'"
 		},
+		"linkedservice_inputtext_connectionString": {
+			"type": "secureString",
+			"metadata": "Secure string for 'connectionString' of 'linkedservice_inputtext'"
+		},
+		"linkedserviceadlsgen2_A_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'linkedserviceadlsgen2_A'"
+		},
+		"linkedservicesql_A_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'linkedservicesql_A'"
+		},
 		"mukund_AzureDataLakeStorageLS_accountKey": {
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'mukund_AzureDataLakeStorageLS'"
+		},
+		"mukund_AzureSqlDatabase1_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'mukund_AzureSqlDatabase1'"
 		},
 		"rak_ls_AzureSqlDatabase_password": {
 			"type": "secureString",
@@ -87,9 +147,25 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'password' of 'sai_AzureSqlDatabaseLS'"
 		},
+		"texttwolinkedservice_connectionString": {
+			"type": "secureString",
+			"metadata": "Secure string for 'connectionString' of 'texttwolinkedservice'"
+		},
 		"ADLS_Csv_file_Source_to_Desti_B_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"Abrar2_AzureSqlDatabaseLS_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver001.database.windows.net"
+		},
+		"Abrar2_AzureSqlDatabaseLS_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"Abrar2_AzureSqlDatabaseLS_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
 		},
 		"Aditi_AzureDataLakeStorageLS_properties_typeProperties_url": {
 			"type": "string",
@@ -107,6 +183,10 @@
 			"type": "string",
 			"defaultValue": "dbadmin"
 		},
+		"Aditi_RestServiceLS_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://jsonplaceholder.typicode.com/"
+		},
 		"Ambica_AzuresqldatabaseLS_properties_typeProperties_server": {
 			"type": "string",
 			"defaultValue": "mydevserver001.database.windows.net"
@@ -120,6 +200,10 @@
 			"defaultValue": "dbadmin"
 		},
 		"Ambica_adlsgen_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage1_divya_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
 		},
@@ -179,6 +263,46 @@
 			"type": "string",
 			"defaultValue": "dbadmin"
 		},
+		"GuruLSAzureSqlDB_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver001.database.windows.net"
+		},
+		"GuruLSAzureSqlDB_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"GuruLSAzureSqlDB_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
+		},
+		"Guru_ADLS_LS_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"Guru_LS_RestService_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://jsonplaceholder.typicode.com/"
+		},
+		"Kuldip_AzureDataLakeStorage_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"Kuldip_LS_RestService_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://jsonplaceholder.typicode.com/"
+		},
+		"LS_AzureSqlDatabase_h_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver001.database.windows.net"
+		},
+		"LS_AzureSqlDatabase_h_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"LS_AzureSqlDatabase_h_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
+		},
 		"LS_Azure_Sql_Database_Copy_properties_typeProperties_server": {
 			"type": "string",
 			"defaultValue": "mydevserver001.database.windows.net"
@@ -191,13 +315,109 @@
 			"type": "string",
 			"defaultValue": "dbadmin"
 		},
+		"LS_Kuldip_SQL_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver001.database.windows.net"
+		},
+		"LS_Kuldip_SQL_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"LS_Kuldip_SQL_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
+		},
+		"LS_Rest_API_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://jsonplaceholder.typicode.com"
+		},
+		"LS_SHIRSB_Sql_server_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "localhost"
+		},
+		"LS_SHIRSB_Sql_server_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "master"
+		},
+		"LS_SHIRSB_Sql_server_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "sachin"
+		},
+		"Manoj_AzureDataLakeStorageKeyvault_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storageaccount689.dfs.core.windows.net"
+		},
 		"Manoj_AzureDataLakeStorageLS_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://storageaccount689.dfs.core.windows.net"
 		},
+		"Manoj_AzureKeyVault_properties_typeProperties_baseUrl": {
+			"type": "string",
+			"defaultValue": "https://keyvaultdev092.vault.azure.net/"
+		},
+		"Manoj_AzureSqlDatabaseLS_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver001.database.windows.net"
+		},
+		"Manoj_AzureSqlDatabaseLS_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"Manoj_AzureSqlDatabaseLS_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
+		},
+		"Manoj_AzureSqlDatabase_Keyvault_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver001.database.windows.net"
+		},
+		"Manoj_AzureSqlDatabase_Keyvault_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"Manoj_RestApi_LS_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://jsonplaceholder.typicode.com/"
+		},
 		"Prateek_AzureDataLakeStorage_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"Prateek_AzureKeyVault_properties_typeProperties_baseUrl": {
+			"type": "string",
+			"defaultValue": "https://keyvaultdev092.vault.azure.net/"
+		},
+		"Prateek_AzureSqlDatabaseWithKeyVault_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver001.database.windows.net"
+		},
+		"Prateek_AzureSqlDatabaseWithKeyVault_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "AdventureWorks"
+		},
+		"Prateek_AzureSqlDatabaseWithKeyVault_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
+		},
+		"Prateek_RestServiceLS_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://jsonplaceholder.typicode.com/"
+		},
+		"PrtSqlServer_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "localhost\\MSSQLSERVER01"
+		},
+		"PrtSqlServer_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"PrtSqlServer_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "prateek123"
+		},
+		"RestServiceLS_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://jsonplaceholder.typicode.com/"
 		},
 		"Shailesh_Azure_sql_db_copy_properties_typeProperties_server": {
 			"type": "string",
@@ -211,13 +431,57 @@
 			"type": "string",
 			"defaultValue": "dbadmin"
 		},
+		"Shailesh_RestAPI_LS_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://jsonplaceholder.typicode.com/"
+		},
+		"Shailesh_SHIR_LS_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "localhost"
+		},
+		"Shailesh_SHIR_LS_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "Shailesh_ADF_SourceDB"
+		},
+		"Shailesh_SHIR_LS_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "shailesh"
+		},
 		"abrar_AzureDataLakeStorage1LS_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
 		},
+		"linkedserviceadlsgen2_A_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"linkedservicesql_A_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver001.database.windows.net"
+		},
+		"linkedservicesql_A_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"linkedservicesql_A_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
+		},
 		"mukund_AzureDataLakeStorageLS_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
+		},
+		"mukund_AzureSqlDatabase1_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver001.database.windows.net"
+		},
+		"mukund_AzureSqlDatabase1_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"mukund_AzureSqlDatabase1_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
 		},
 		"rak_ls_AzureSqlDatabase_properties_typeProperties_server": {
 			"type": "string",
@@ -235,6 +499,10 @@
 			"type": "string",
 			"defaultValue": "https://storageaccount689.dfs.core.windows.net/"
 		},
+		"sai_AzureKeyVaultls_properties_typeProperties_baseUrl": {
+			"type": "string",
+			"defaultValue": "https://keyvaultdev092.vault.azure.net/"
+		},
 		"sai_AzureSqlDatabaseLS_properties_typeProperties_server": {
 			"type": "string",
 			"defaultValue": "mydevserver001.database.windows.net"
@@ -244,6 +512,18 @@
 			"defaultValue": "adventureworks"
 		},
 		"sai_AzureSqlDatabaseLS_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "dbadmin"
+		},
+		"sai_AzureSqlDatabasekeyvault_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "mydevserver001.database.windows.net"
+		},
+		"sai_AzureSqlDatabasekeyvault_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "adventureworks"
+		},
+		"sai_AzureSqlDatabasekeyvault_properties_typeProperties_userName": {
 			"type": "string",
 			"defaultValue": "dbadmin"
 		},
@@ -277,6 +557,9 @@
 					"ADLS_Csv_file_Source_to_Desti_B_accountKey": {
 						"value": "[parameters('ADLS_Csv_file_Source_to_Desti_B_accountKey')]"
 					},
+					"Abrar2_AzureSqlDatabaseLS_password": {
+						"value": "[parameters('Abrar2_AzureSqlDatabaseLS_password')]"
+					},
 					"Aditi_AzureDataLakeStorageLS_accountKey": {
 						"value": "[parameters('Aditi_AzureDataLakeStorageLS_accountKey')]"
 					},
@@ -291,6 +574,9 @@
 					},
 					"AzureBlobStorage1_connectionString": {
 						"value": "[parameters('AzureBlobStorage1_connectionString')]"
+					},
+					"AzureDataLakeStorage1_divya_accountKey": {
+						"value": "[parameters('AzureDataLakeStorage1_divya_accountKey')]"
 					},
 					"AzureDataLakeStorageLS_accountKey": {
 						"value": "[parameters('AzureDataLakeStorageLS_accountKey')]"
@@ -307,26 +593,17 @@
 					"CopySQLfromBlob_connectionString": {
 						"value": "[parameters('CopySQLfromBlob_connectionString')]"
 					},
-					"LS_Azure_Sql_Database_Copy_password": {
-						"value": "[parameters('LS_Azure_Sql_Database_Copy_password')]"
-					},
-					"Manoj_AzureDataLakeStorageLS_accountKey": {
-						"value": "[parameters('Manoj_AzureDataLakeStorageLS_accountKey')]"
-					},
-					"Prateek_AzureDataLakeStorage_accountKey": {
-						"value": "[parameters('Prateek_AzureDataLakeStorage_accountKey')]"
-					},
-					"Shailesh_Azure_sql_db_copy_password": {
-						"value": "[parameters('Shailesh_Azure_sql_db_copy_password')]"
-					},
-					"abrar_AzureDataLakeStorage1LS_accountKey": {
-						"value": "[parameters('abrar_AzureDataLakeStorage1LS_accountKey')]"
-					},
-					"mukund_AzureDataLakeStorageLS_accountKey": {
-						"value": "[parameters('mukund_AzureDataLakeStorageLS_accountKey')]"
-					},
 					"ADLS_Csv_file_Source_to_Desti_B_properties_typeProperties_url": {
 						"value": "[parameters('ADLS_Csv_file_Source_to_Desti_B_properties_typeProperties_url')]"
+					},
+					"Abrar2_AzureSqlDatabaseLS_properties_typeProperties_server": {
+						"value": "[parameters('Abrar2_AzureSqlDatabaseLS_properties_typeProperties_server')]"
+					},
+					"Abrar2_AzureSqlDatabaseLS_properties_typeProperties_database": {
+						"value": "[parameters('Abrar2_AzureSqlDatabaseLS_properties_typeProperties_database')]"
+					},
+					"Abrar2_AzureSqlDatabaseLS_properties_typeProperties_userName": {
+						"value": "[parameters('Abrar2_AzureSqlDatabaseLS_properties_typeProperties_userName')]"
 					},
 					"Aditi_AzureDataLakeStorageLS_properties_typeProperties_url": {
 						"value": "[parameters('Aditi_AzureDataLakeStorageLS_properties_typeProperties_url')]"
@@ -340,6 +617,9 @@
 					"Aditi_AzureSqlDatabaseLS_properties_typeProperties_userName": {
 						"value": "[parameters('Aditi_AzureSqlDatabaseLS_properties_typeProperties_userName')]"
 					},
+					"Aditi_RestServiceLS_properties_typeProperties_url": {
+						"value": "[parameters('Aditi_RestServiceLS_properties_typeProperties_url')]"
+					},
 					"Ambica_AzuresqldatabaseLS_properties_typeProperties_server": {
 						"value": "[parameters('Ambica_AzuresqldatabaseLS_properties_typeProperties_server')]"
 					},
@@ -351,6 +631,9 @@
 					},
 					"Ambica_adlsgen_properties_typeProperties_url": {
 						"value": "[parameters('Ambica_adlsgen_properties_typeProperties_url')]"
+					},
+					"AzureDataLakeStorage1_divya_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorage1_divya_properties_typeProperties_url')]"
 					},
 					"AzureDataLakeStorageLS_properties_typeProperties_url": {
 						"value": "[parameters('AzureDataLakeStorageLS_properties_typeProperties_url')]"
@@ -384,36 +667,6 @@
 					},
 					"AzureSqlDatabaseLSEveningBatch_properties_typeProperties_userName": {
 						"value": "[parameters('AzureSqlDatabaseLSEveningBatch_properties_typeProperties_userName')]"
-					},
-					"LS_Azure_Sql_Database_Copy_properties_typeProperties_server": {
-						"value": "[parameters('LS_Azure_Sql_Database_Copy_properties_typeProperties_server')]"
-					},
-					"LS_Azure_Sql_Database_Copy_properties_typeProperties_database": {
-						"value": "[parameters('LS_Azure_Sql_Database_Copy_properties_typeProperties_database')]"
-					},
-					"LS_Azure_Sql_Database_Copy_properties_typeProperties_userName": {
-						"value": "[parameters('LS_Azure_Sql_Database_Copy_properties_typeProperties_userName')]"
-					},
-					"Manoj_AzureDataLakeStorageLS_properties_typeProperties_url": {
-						"value": "[parameters('Manoj_AzureDataLakeStorageLS_properties_typeProperties_url')]"
-					},
-					"Prateek_AzureDataLakeStorage_properties_typeProperties_url": {
-						"value": "[parameters('Prateek_AzureDataLakeStorage_properties_typeProperties_url')]"
-					},
-					"Shailesh_Azure_sql_db_copy_properties_typeProperties_server": {
-						"value": "[parameters('Shailesh_Azure_sql_db_copy_properties_typeProperties_server')]"
-					},
-					"Shailesh_Azure_sql_db_copy_properties_typeProperties_database": {
-						"value": "[parameters('Shailesh_Azure_sql_db_copy_properties_typeProperties_database')]"
-					},
-					"Shailesh_Azure_sql_db_copy_properties_typeProperties_userName": {
-						"value": "[parameters('Shailesh_Azure_sql_db_copy_properties_typeProperties_userName')]"
-					},
-					"abrar_AzureDataLakeStorage1LS_properties_typeProperties_url": {
-						"value": "[parameters('abrar_AzureDataLakeStorage1LS_properties_typeProperties_url')]"
-					},
-					"mukund_AzureDataLakeStorageLS_properties_typeProperties_url": {
-						"value": "[parameters('mukund_AzureDataLakeStorageLS_properties_typeProperties_url')]"
 					}
 				}
 			},
@@ -433,35 +686,134 @@
 					"factoryName": {
 						"value": "[parameters('factoryName')]"
 					},
-					"rak_ls_AzureSqlDatabase_password": {
-						"value": "[parameters('rak_ls_AzureSqlDatabase_password')]"
+					"GuruLSAzureSqlDB_password": {
+						"value": "[parameters('GuruLSAzureSqlDB_password')]"
 					},
-					"sai_AzureDataLakeStorageLS_accountKey": {
-						"value": "[parameters('sai_AzureDataLakeStorageLS_accountKey')]"
+					"Guru_ADLS_LS_accountKey": {
+						"value": "[parameters('Guru_ADLS_LS_accountKey')]"
 					},
-					"sai_AzureSqlDatabaseLS_password": {
-						"value": "[parameters('sai_AzureSqlDatabaseLS_password')]"
+					"Kuldip_AzureDataLakeStorage_accountKey": {
+						"value": "[parameters('Kuldip_AzureDataLakeStorage_accountKey')]"
 					},
-					"rak_ls_AzureSqlDatabase_properties_typeProperties_server": {
-						"value": "[parameters('rak_ls_AzureSqlDatabase_properties_typeProperties_server')]"
+					"LS_AzureSqlDatabase_h_password": {
+						"value": "[parameters('LS_AzureSqlDatabase_h_password')]"
 					},
-					"rak_ls_AzureSqlDatabase_properties_typeProperties_database": {
-						"value": "[parameters('rak_ls_AzureSqlDatabase_properties_typeProperties_database')]"
+					"LS_Azure_Sql_Database_Copy_password": {
+						"value": "[parameters('LS_Azure_Sql_Database_Copy_password')]"
 					},
-					"rak_ls_AzureSqlDatabase_properties_typeProperties_userName": {
-						"value": "[parameters('rak_ls_AzureSqlDatabase_properties_typeProperties_userName')]"
+					"LS_Kuldip_SQL_password": {
+						"value": "[parameters('LS_Kuldip_SQL_password')]"
 					},
-					"sai_AzureDataLakeStorageLS_properties_typeProperties_url": {
-						"value": "[parameters('sai_AzureDataLakeStorageLS_properties_typeProperties_url')]"
+					"Manoj_AzureDataLakeStorageLS_accountKey": {
+						"value": "[parameters('Manoj_AzureDataLakeStorageLS_accountKey')]"
 					},
-					"sai_AzureSqlDatabaseLS_properties_typeProperties_server": {
-						"value": "[parameters('sai_AzureSqlDatabaseLS_properties_typeProperties_server')]"
+					"Manoj_AzureSqlDatabaseLS_password": {
+						"value": "[parameters('Manoj_AzureSqlDatabaseLS_password')]"
 					},
-					"sai_AzureSqlDatabaseLS_properties_typeProperties_database": {
-						"value": "[parameters('sai_AzureSqlDatabaseLS_properties_typeProperties_database')]"
+					"Prateek_AzureDataLakeStorage_accountKey": {
+						"value": "[parameters('Prateek_AzureDataLakeStorage_accountKey')]"
 					},
-					"sai_AzureSqlDatabaseLS_properties_typeProperties_userName": {
-						"value": "[parameters('sai_AzureSqlDatabaseLS_properties_typeProperties_userName')]"
+					"Shailesh_Azure_sql_db_copy_password": {
+						"value": "[parameters('Shailesh_Azure_sql_db_copy_password')]"
+					},
+					"GuruLSAzureSqlDB_properties_typeProperties_server": {
+						"value": "[parameters('GuruLSAzureSqlDB_properties_typeProperties_server')]"
+					},
+					"GuruLSAzureSqlDB_properties_typeProperties_database": {
+						"value": "[parameters('GuruLSAzureSqlDB_properties_typeProperties_database')]"
+					},
+					"GuruLSAzureSqlDB_properties_typeProperties_userName": {
+						"value": "[parameters('GuruLSAzureSqlDB_properties_typeProperties_userName')]"
+					},
+					"Guru_ADLS_LS_properties_typeProperties_url": {
+						"value": "[parameters('Guru_ADLS_LS_properties_typeProperties_url')]"
+					},
+					"Guru_LS_RestService_properties_typeProperties_url": {
+						"value": "[parameters('Guru_LS_RestService_properties_typeProperties_url')]"
+					},
+					"Kuldip_AzureDataLakeStorage_properties_typeProperties_url": {
+						"value": "[parameters('Kuldip_AzureDataLakeStorage_properties_typeProperties_url')]"
+					},
+					"Kuldip_LS_RestService_properties_typeProperties_url": {
+						"value": "[parameters('Kuldip_LS_RestService_properties_typeProperties_url')]"
+					},
+					"LS_AzureSqlDatabase_h_properties_typeProperties_server": {
+						"value": "[parameters('LS_AzureSqlDatabase_h_properties_typeProperties_server')]"
+					},
+					"LS_AzureSqlDatabase_h_properties_typeProperties_database": {
+						"value": "[parameters('LS_AzureSqlDatabase_h_properties_typeProperties_database')]"
+					},
+					"LS_AzureSqlDatabase_h_properties_typeProperties_userName": {
+						"value": "[parameters('LS_AzureSqlDatabase_h_properties_typeProperties_userName')]"
+					},
+					"LS_Azure_Sql_Database_Copy_properties_typeProperties_server": {
+						"value": "[parameters('LS_Azure_Sql_Database_Copy_properties_typeProperties_server')]"
+					},
+					"LS_Azure_Sql_Database_Copy_properties_typeProperties_database": {
+						"value": "[parameters('LS_Azure_Sql_Database_Copy_properties_typeProperties_database')]"
+					},
+					"LS_Azure_Sql_Database_Copy_properties_typeProperties_userName": {
+						"value": "[parameters('LS_Azure_Sql_Database_Copy_properties_typeProperties_userName')]"
+					},
+					"LS_Kuldip_SQL_properties_typeProperties_server": {
+						"value": "[parameters('LS_Kuldip_SQL_properties_typeProperties_server')]"
+					},
+					"LS_Kuldip_SQL_properties_typeProperties_database": {
+						"value": "[parameters('LS_Kuldip_SQL_properties_typeProperties_database')]"
+					},
+					"LS_Kuldip_SQL_properties_typeProperties_userName": {
+						"value": "[parameters('LS_Kuldip_SQL_properties_typeProperties_userName')]"
+					},
+					"LS_Rest_API_properties_typeProperties_url": {
+						"value": "[parameters('LS_Rest_API_properties_typeProperties_url')]"
+					},
+					"Manoj_AzureDataLakeStorageLS_properties_typeProperties_url": {
+						"value": "[parameters('Manoj_AzureDataLakeStorageLS_properties_typeProperties_url')]"
+					},
+					"Manoj_AzureKeyVault_properties_typeProperties_baseUrl": {
+						"value": "[parameters('Manoj_AzureKeyVault_properties_typeProperties_baseUrl')]"
+					},
+					"Manoj_AzureSqlDatabaseLS_properties_typeProperties_server": {
+						"value": "[parameters('Manoj_AzureSqlDatabaseLS_properties_typeProperties_server')]"
+					},
+					"Manoj_AzureSqlDatabaseLS_properties_typeProperties_database": {
+						"value": "[parameters('Manoj_AzureSqlDatabaseLS_properties_typeProperties_database')]"
+					},
+					"Manoj_AzureSqlDatabaseLS_properties_typeProperties_userName": {
+						"value": "[parameters('Manoj_AzureSqlDatabaseLS_properties_typeProperties_userName')]"
+					},
+					"Manoj_AzureSqlDatabase_Keyvault_properties_typeProperties_server": {
+						"value": "[parameters('Manoj_AzureSqlDatabase_Keyvault_properties_typeProperties_server')]"
+					},
+					"Manoj_AzureSqlDatabase_Keyvault_properties_typeProperties_database": {
+						"value": "[parameters('Manoj_AzureSqlDatabase_Keyvault_properties_typeProperties_database')]"
+					},
+					"Manoj_RestApi_LS_properties_typeProperties_url": {
+						"value": "[parameters('Manoj_RestApi_LS_properties_typeProperties_url')]"
+					},
+					"Prateek_AzureDataLakeStorage_properties_typeProperties_url": {
+						"value": "[parameters('Prateek_AzureDataLakeStorage_properties_typeProperties_url')]"
+					},
+					"Prateek_AzureKeyVault_properties_typeProperties_baseUrl": {
+						"value": "[parameters('Prateek_AzureKeyVault_properties_typeProperties_baseUrl')]"
+					},
+					"Prateek_RestServiceLS_properties_typeProperties_url": {
+						"value": "[parameters('Prateek_RestServiceLS_properties_typeProperties_url')]"
+					},
+					"RestServiceLS_properties_typeProperties_url": {
+						"value": "[parameters('RestServiceLS_properties_typeProperties_url')]"
+					},
+					"Shailesh_Azure_sql_db_copy_properties_typeProperties_server": {
+						"value": "[parameters('Shailesh_Azure_sql_db_copy_properties_typeProperties_server')]"
+					},
+					"Shailesh_Azure_sql_db_copy_properties_typeProperties_database": {
+						"value": "[parameters('Shailesh_Azure_sql_db_copy_properties_typeProperties_database')]"
+					},
+					"Shailesh_Azure_sql_db_copy_properties_typeProperties_userName": {
+						"value": "[parameters('Shailesh_Azure_sql_db_copy_properties_typeProperties_userName')]"
+					},
+					"Shailesh_RestAPI_LS_properties_typeProperties_url": {
+						"value": "[parameters('Shailesh_RestAPI_LS_properties_typeProperties_url')]"
 					}
 				}
 			},
@@ -482,6 +834,87 @@
 				"parameters": {
 					"factoryName": {
 						"value": "[parameters('factoryName')]"
+					},
+					"abrar_AzureDataLakeStorage1LS_accountKey": {
+						"value": "[parameters('abrar_AzureDataLakeStorage1LS_accountKey')]"
+					},
+					"linkedservice_inputtext_connectionString": {
+						"value": "[parameters('linkedservice_inputtext_connectionString')]"
+					},
+					"linkedserviceadlsgen2_A_accountKey": {
+						"value": "[parameters('linkedserviceadlsgen2_A_accountKey')]"
+					},
+					"linkedservicesql_A_password": {
+						"value": "[parameters('linkedservicesql_A_password')]"
+					},
+					"mukund_AzureDataLakeStorageLS_accountKey": {
+						"value": "[parameters('mukund_AzureDataLakeStorageLS_accountKey')]"
+					},
+					"mukund_AzureSqlDatabase1_password": {
+						"value": "[parameters('mukund_AzureSqlDatabase1_password')]"
+					},
+					"rak_ls_AzureSqlDatabase_password": {
+						"value": "[parameters('rak_ls_AzureSqlDatabase_password')]"
+					},
+					"sai_AzureDataLakeStorageLS_accountKey": {
+						"value": "[parameters('sai_AzureDataLakeStorageLS_accountKey')]"
+					},
+					"sai_AzureSqlDatabaseLS_password": {
+						"value": "[parameters('sai_AzureSqlDatabaseLS_password')]"
+					},
+					"texttwolinkedservice_connectionString": {
+						"value": "[parameters('texttwolinkedservice_connectionString')]"
+					},
+					"abrar_AzureDataLakeStorage1LS_properties_typeProperties_url": {
+						"value": "[parameters('abrar_AzureDataLakeStorage1LS_properties_typeProperties_url')]"
+					},
+					"linkedserviceadlsgen2_A_properties_typeProperties_url": {
+						"value": "[parameters('linkedserviceadlsgen2_A_properties_typeProperties_url')]"
+					},
+					"linkedservicesql_A_properties_typeProperties_server": {
+						"value": "[parameters('linkedservicesql_A_properties_typeProperties_server')]"
+					},
+					"linkedservicesql_A_properties_typeProperties_database": {
+						"value": "[parameters('linkedservicesql_A_properties_typeProperties_database')]"
+					},
+					"linkedservicesql_A_properties_typeProperties_userName": {
+						"value": "[parameters('linkedservicesql_A_properties_typeProperties_userName')]"
+					},
+					"mukund_AzureDataLakeStorageLS_properties_typeProperties_url": {
+						"value": "[parameters('mukund_AzureDataLakeStorageLS_properties_typeProperties_url')]"
+					},
+					"mukund_AzureSqlDatabase1_properties_typeProperties_server": {
+						"value": "[parameters('mukund_AzureSqlDatabase1_properties_typeProperties_server')]"
+					},
+					"mukund_AzureSqlDatabase1_properties_typeProperties_database": {
+						"value": "[parameters('mukund_AzureSqlDatabase1_properties_typeProperties_database')]"
+					},
+					"mukund_AzureSqlDatabase1_properties_typeProperties_userName": {
+						"value": "[parameters('mukund_AzureSqlDatabase1_properties_typeProperties_userName')]"
+					},
+					"rak_ls_AzureSqlDatabase_properties_typeProperties_server": {
+						"value": "[parameters('rak_ls_AzureSqlDatabase_properties_typeProperties_server')]"
+					},
+					"rak_ls_AzureSqlDatabase_properties_typeProperties_database": {
+						"value": "[parameters('rak_ls_AzureSqlDatabase_properties_typeProperties_database')]"
+					},
+					"rak_ls_AzureSqlDatabase_properties_typeProperties_userName": {
+						"value": "[parameters('rak_ls_AzureSqlDatabase_properties_typeProperties_userName')]"
+					},
+					"sai_AzureDataLakeStorageLS_properties_typeProperties_url": {
+						"value": "[parameters('sai_AzureDataLakeStorageLS_properties_typeProperties_url')]"
+					},
+					"sai_AzureKeyVaultls_properties_typeProperties_baseUrl": {
+						"value": "[parameters('sai_AzureKeyVaultls_properties_typeProperties_baseUrl')]"
+					},
+					"sai_AzureSqlDatabaseLS_properties_typeProperties_server": {
+						"value": "[parameters('sai_AzureSqlDatabaseLS_properties_typeProperties_server')]"
+					},
+					"sai_AzureSqlDatabaseLS_properties_typeProperties_database": {
+						"value": "[parameters('sai_AzureSqlDatabaseLS_properties_typeProperties_database')]"
+					},
+					"sai_AzureSqlDatabaseLS_properties_typeProperties_userName": {
+						"value": "[parameters('sai_AzureSqlDatabaseLS_properties_typeProperties_userName')]"
 					}
 				}
 			},
@@ -542,15 +975,6 @@
 				"parameters": {
 					"factoryName": {
 						"value": "[parameters('factoryName')]"
-					},
-					"AzureSqlDatabaseLSNewwithKeyVault_properties_typeProperties_server": {
-						"value": "[parameters('AzureSqlDatabaseLSNewwithKeyVault_properties_typeProperties_server')]"
-					},
-					"AzureSqlDatabaseLSNewwithKeyVault_properties_typeProperties_database": {
-						"value": "[parameters('AzureSqlDatabaseLSNewwithKeyVault_properties_typeProperties_database')]"
-					},
-					"AzureSqlDatabaseLSNewwithKeyVault_properties_typeProperties_userName": {
-						"value": "[parameters('AzureSqlDatabaseLSNewwithKeyVault_properties_typeProperties_userName')]"
 					}
 				}
 			},
@@ -596,6 +1020,332 @@
 			},
 			"dependsOn": [
 				"[resourceId('Microsoft.Resources/deployments', 'rakendtoendadf_ArmTemplate_6')]"
+			]
+		},
+		{
+			"name": "rakendtoendadf_ArmTemplate_8",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_8.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'rakendtoendadf_ArmTemplate_7')]"
+			]
+		},
+		{
+			"name": "rakendtoendadf_ArmTemplate_9",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_9.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'rakendtoendadf_ArmTemplate_8')]"
+			]
+		},
+		{
+			"name": "rakendtoendadf_ArmTemplate_10",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_10.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'rakendtoendadf_ArmTemplate_9')]"
+			]
+		},
+		{
+			"name": "rakendtoendadf_ArmTemplate_11",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_11.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'rakendtoendadf_ArmTemplate_10')]"
+			]
+		},
+		{
+			"name": "rakendtoendadf_ArmTemplate_12",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_12.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'rakendtoendadf_ArmTemplate_11')]"
+			]
+		},
+		{
+			"name": "rakendtoendadf_ArmTemplate_13",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_13.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"LS_SHIRSB_Sql_server_password": {
+						"value": "[parameters('LS_SHIRSB_Sql_server_password')]"
+					},
+					"AzureSqlDatabaseLSNewwithKeyVault_properties_typeProperties_server": {
+						"value": "[parameters('AzureSqlDatabaseLSNewwithKeyVault_properties_typeProperties_server')]"
+					},
+					"AzureSqlDatabaseLSNewwithKeyVault_properties_typeProperties_database": {
+						"value": "[parameters('AzureSqlDatabaseLSNewwithKeyVault_properties_typeProperties_database')]"
+					},
+					"AzureSqlDatabaseLSNewwithKeyVault_properties_typeProperties_userName": {
+						"value": "[parameters('AzureSqlDatabaseLSNewwithKeyVault_properties_typeProperties_userName')]"
+					},
+					"LS_SHIRSB_Sql_server_properties_typeProperties_server": {
+						"value": "[parameters('LS_SHIRSB_Sql_server_properties_typeProperties_server')]"
+					},
+					"LS_SHIRSB_Sql_server_properties_typeProperties_database": {
+						"value": "[parameters('LS_SHIRSB_Sql_server_properties_typeProperties_database')]"
+					},
+					"LS_SHIRSB_Sql_server_properties_typeProperties_userName": {
+						"value": "[parameters('LS_SHIRSB_Sql_server_properties_typeProperties_userName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'rakendtoendadf_ArmTemplate_12')]"
+			]
+		},
+		{
+			"name": "rakendtoendadf_ArmTemplate_14",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_14.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"PrtSqlServer_password": {
+						"value": "[parameters('PrtSqlServer_password')]"
+					},
+					"Shailesh_SHIR_LS_password": {
+						"value": "[parameters('Shailesh_SHIR_LS_password')]"
+					},
+					"Manoj_AzureDataLakeStorageKeyvault_properties_typeProperties_url": {
+						"value": "[parameters('Manoj_AzureDataLakeStorageKeyvault_properties_typeProperties_url')]"
+					},
+					"Prateek_AzureSqlDatabaseWithKeyVault_properties_typeProperties_server": {
+						"value": "[parameters('Prateek_AzureSqlDatabaseWithKeyVault_properties_typeProperties_server')]"
+					},
+					"Prateek_AzureSqlDatabaseWithKeyVault_properties_typeProperties_database": {
+						"value": "[parameters('Prateek_AzureSqlDatabaseWithKeyVault_properties_typeProperties_database')]"
+					},
+					"Prateek_AzureSqlDatabaseWithKeyVault_properties_typeProperties_userName": {
+						"value": "[parameters('Prateek_AzureSqlDatabaseWithKeyVault_properties_typeProperties_userName')]"
+					},
+					"PrtSqlServer_properties_typeProperties_server": {
+						"value": "[parameters('PrtSqlServer_properties_typeProperties_server')]"
+					},
+					"PrtSqlServer_properties_typeProperties_database": {
+						"value": "[parameters('PrtSqlServer_properties_typeProperties_database')]"
+					},
+					"PrtSqlServer_properties_typeProperties_userName": {
+						"value": "[parameters('PrtSqlServer_properties_typeProperties_userName')]"
+					},
+					"Shailesh_SHIR_LS_properties_typeProperties_server": {
+						"value": "[parameters('Shailesh_SHIR_LS_properties_typeProperties_server')]"
+					},
+					"Shailesh_SHIR_LS_properties_typeProperties_database": {
+						"value": "[parameters('Shailesh_SHIR_LS_properties_typeProperties_database')]"
+					},
+					"Shailesh_SHIR_LS_properties_typeProperties_userName": {
+						"value": "[parameters('Shailesh_SHIR_LS_properties_typeProperties_userName')]"
+					},
+					"sai_AzureSqlDatabasekeyvault_properties_typeProperties_server": {
+						"value": "[parameters('sai_AzureSqlDatabasekeyvault_properties_typeProperties_server')]"
+					},
+					"sai_AzureSqlDatabasekeyvault_properties_typeProperties_database": {
+						"value": "[parameters('sai_AzureSqlDatabasekeyvault_properties_typeProperties_database')]"
+					},
+					"sai_AzureSqlDatabasekeyvault_properties_typeProperties_userName": {
+						"value": "[parameters('sai_AzureSqlDatabasekeyvault_properties_typeProperties_userName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'rakendtoendadf_ArmTemplate_13')]"
+			]
+		},
+		{
+			"name": "rakendtoendadf_ArmTemplate_15",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_15.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'rakendtoendadf_ArmTemplate_14')]"
+			]
+		},
+		{
+			"name": "rakendtoendadf_ArmTemplate_16",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_16.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'rakendtoendadf_ArmTemplate_15')]"
+			]
+		},
+		{
+			"name": "rakendtoendadf_ArmTemplate_17",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_17.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'rakendtoendadf_ArmTemplate_16')]"
+			]
+		},
+		{
+			"name": "rakendtoendadf_ArmTemplate_18",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_18.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'rakendtoendadf_ArmTemplate_17')]"
+			]
+		},
+		{
+			"name": "rakendtoendadf_ArmTemplate_19",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_19.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'rakendtoendadf_ArmTemplate_18')]"
+			]
+		},
+		{
+			"name": "rakendtoendadf_ArmTemplate_20",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_20.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'rakendtoendadf_ArmTemplate_19')]"
 			]
 		}
 	]
