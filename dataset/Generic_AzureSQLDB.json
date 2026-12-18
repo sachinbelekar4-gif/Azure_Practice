@@ -1,0 +1,17 @@
+{
+	"name": "Generic_AzureSQLDB",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Aditi_AzureSqlDatabaseLS",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [],
+		"typeProperties": {
+			"schema": "SalesLT",
+			"table": "Address"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

@@ -1,0 +1,71 @@
+{
+	"name": "PL_Copy_Data_from_procedure",
+	"properties": {
+		"activities": [
+			{
+				"name": "procduret_to_csv",
+				"type": "Copy",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"source": {
+						"type": "AzureSqlSource",
+						"sqlReaderStoredProcedureName": "[dbo].[usp_get_daily_product_model_data]",
+						"storedProcedureParameters": {
+							"date": {
+								"type": "DateTime",
+								"value": "2006-06-01"
+							}
+						},
+						"queryTimeout": "02:00:00",
+						"isolationLevel": "ReadUncommitted",
+						"partitionOption": "None"
+					},
+					"sink": {
+						"type": "ParquetSink",
+						"storeSettings": {
+							"type": "AzureBlobFSWriteSettings"
+						},
+						"formatSettings": {
+							"type": "ParquetWriteSettings"
+						}
+					},
+					"enableStaging": false,
+					"translator": {
+						"type": "TabularTranslator",
+						"typeConversion": true,
+						"typeConversionSettings": {
+							"allowDataTruncation": true,
+							"treatBooleanAsNumber": false
+						}
+					}
+				},
+				"inputs": [
+					{
+						"referenceName": "Azure_Sql_Generic_Connection_B",
+						"type": "DatasetReference"
+					}
+				],
+				"outputs": [
+					{
+						"referenceName": "ds_genric_parquet_table_name",
+						"type": "DatasetReference"
+					}
+				]
+			}
+		],
+		"folder": {
+			"name": "Azure Practice_SB/Copy_data_from_Procedure"
+		},
+		"annotations": [],
+		"lastPublishTime": "2026-12-04T02:35:58Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

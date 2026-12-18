@@ -1,0 +1,57 @@
+{
+	"name": "PL09_SP_Activity",
+	"properties": {
+		"activities": [
+			{
+				"name": "Stored procedure1",
+				"type": "SqlServerStoredProcedure",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"storedProcedureName": "[dbo].[usp_update_getDailyOrderData]",
+					"storedProcedureParameters": {
+						"NewUnitPrice": {
+							"value": {
+								"value": "@pipeline().parameters.UpdatedPrice",
+								"type": "Expression"
+							},
+							"type": "Decimal"
+						},
+						"SalesOrderDetailID": {
+							"value": {
+								"value": "@pipeline().parameters.Id",
+								"type": "Expression"
+							},
+							"type": "Int32"
+						}
+					}
+				},
+				"linkedServiceName": {
+					"referenceName": "LS_Kuldip_SQL",
+					"type": "LinkedServiceReference"
+				}
+			}
+		],
+		"parameters": {
+			"UpdatedPrice": {
+				"type": "string"
+			},
+			"Id": {
+				"type": "string"
+			}
+		},
+		"folder": {
+			"name": "Kuldip_Morning Batch"
+		},
+		"annotations": [],
+		"lastPublishTime": "2026-12-08T17:21:31Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

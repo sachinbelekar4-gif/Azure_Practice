@@ -1,0 +1,28 @@
+{
+	"name": "DS_kuldip_SInk_Order_PQ",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Kuldip_AzureDataLakeStorage",
+			"type": "LinkedServiceReference"
+		},
+		"folder": {
+			"name": "DS_Kuldip"
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@concat(utcNow(),'.parquet')",
+					"type": "Expression"
+				},
+				"folderPath": "Orders",
+				"fileSystem": "kuldip"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

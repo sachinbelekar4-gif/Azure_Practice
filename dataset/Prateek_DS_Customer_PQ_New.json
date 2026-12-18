@@ -1,0 +1,21 @@
+{
+	"name": "Prateek_DS_Customer_PQ_New",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Prateek_AzureDataLakeStorage",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "Prateek_customer.parquet",
+				"fileSystem": "output"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

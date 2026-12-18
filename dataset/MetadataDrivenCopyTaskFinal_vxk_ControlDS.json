@@ -1,0 +1,20 @@
+{
+	"name": "MetadataDrivenCopyTaskFinal_vxk_ControlDS",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureSqlDatabaseLS",
+			"type": "LinkedServiceReference"
+		},
+		"folder": {
+			"name": "MetadataDrivenCopyTaskFinal_vxk_20261215"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [],
+		"typeProperties": {
+			"schema": "SalesLT",
+			"table": "MainControlTable_vxk"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

@@ -55,8 +55,11 @@
 				]
 			}
 		],
+		"folder": {
+			"name": "Aditi"
+		},
 		"annotations": [],
-		"lastPublishTime": "2026-11-26T03:04:31Z"
+		"lastPublishTime": "2026-12-17T14:31:24Z"
 	},
 	"type": "Microsoft.DataFactory/factories/pipelines"
 }

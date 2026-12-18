@@ -1,0 +1,22 @@
+{
+	"name": "Shailesh_SHIR_LS",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"description": "Shailesh's LS for SHIR",
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "localhost",
+			"database": "Shailesh_ADF_SourceDB",
+			"encrypt": "mandatory",
+			"trustServerCertificate": true,
+			"authenticationType": "SQL",
+			"userName": "shailesh",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI3MGMwOTJkNC0xOTg2LTQyOTEtYTExMS1kZWMzOTRmNzlkYTkiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "ShaiSHIR",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

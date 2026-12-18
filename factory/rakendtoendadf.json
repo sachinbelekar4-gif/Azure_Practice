@@ -1,6 +1,15 @@
 {
 	"name": "rakendtoendadf",
 	"properties": {
+		"globalConfigurations": {
+			"mountedConfiguration": [
+				{
+					"workspaceId": "58a047d9-2938-48a4-ad37-c6c19a4c2792",
+					"artifactId": "3088e7f8-c2e7-4826-8e94-baf5b2fb3a22",
+					"type": "auto-provision"
+				}
+			]
+		},
 		"trustModeClaimForMi": {
 			"value": "Disabled",
 			"editable": true,

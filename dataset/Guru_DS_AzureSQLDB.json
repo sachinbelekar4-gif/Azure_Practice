@@ -1,0 +1,13 @@
+{
+	"name": "Guru_DS_AzureSQLDB",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "GuruLSAzureSqlDB",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

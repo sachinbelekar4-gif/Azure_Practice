@@ -1,0 +1,29 @@
+{
+	"name": "DS_MutipletabletoGen2",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Manoj_AzureDataLakeStorageLS",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"MultipleTablename": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@Concat(dataset().MultipleTablename,'.Parquet')",
+					"type": "Expression"
+				},
+				"fileSystem": "alltables"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

@@ -1,0 +1,76 @@
+{
+	"name": "Kuldip_DS_SQL",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_Kuldip_SQL",
+			"type": "LinkedServiceReference"
+		},
+		"folder": {
+			"name": "DS_Kuldip"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "Item_Identifier",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "Item_Weight",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "Item_Fat_Content",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "Item_Visibility",
+				"type": "varchar"
+			},
+			{
+				"name": "Item_Type",
+				"type": "varchar"
+			},
+			{
+				"name": "Item_MRP",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "Outlet_Identifier",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "Outlet_Establishment_Year",
+				"type": "date"
+			},
+			{
+				"name": "Outlet_Size",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "Outlet_Location_Type",
+				"type": "varchar"
+			},
+			{
+				"name": "Outlet_Type",
+				"type": "varchar"
+			},
+			{
+				"name": "Item_Outlet_Sales",
+				"type": "int",
+				"precision": 10
+			}
+		],
+		"typeProperties": {
+			"schema": "SalesLT",
+			"table": "Customer"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

@@ -1,0 +1,46 @@
+{
+	"name": "DS_Sql_Sever_Local",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_SHIRSB_Sql_server",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": [
+			{
+				"name": "name",
+				"type": "nvarchar"
+			},
+			{
+				"name": "number",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "type",
+				"type": "nchar"
+			},
+			{
+				"name": "low",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "high",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "status",
+				"type": "int",
+				"precision": 10
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "spt_values"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

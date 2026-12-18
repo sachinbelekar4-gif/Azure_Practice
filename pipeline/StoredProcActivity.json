@@ -1,0 +1,59 @@
+{
+	"name": "StoredProcActivity",
+	"properties": {
+		"activities": [
+			{
+				"name": "Stored procedure1",
+				"type": "SqlServerStoredProcedure",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"storedProcedureName": "[dbo].[usp_update_daily_orders_data]",
+					"storedProcedureParameters": {
+						"NewUnitPrice": {
+							"value": {
+								"value": "@pipeline().parameters.UpdatedPrice",
+								"type": "Expression"
+							},
+							"type": "Decimal"
+						},
+						"SalesOrderDetailId": {
+							"value": {
+								"value": "@pipeline().parameters.Id",
+								"type": "Expression"
+							},
+							"type": "Int32"
+						}
+					}
+				},
+				"linkedServiceName": {
+					"referenceName": "AzureSqlDatabaseLS",
+					"type": "LinkedServiceReference"
+				}
+			}
+		],
+		"parameters": {
+			"UpdatedPrice": {
+				"type": "string",
+				"defaultValue": "10"
+			},
+			"Id": {
+				"type": "string",
+				"defaultValue": "110567"
+			}
+		},
+		"folder": {
+			"name": "Prateek"
+		},
+		"annotations": [],
+		"lastPublishTime": "2026-12-08T05:43:29Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

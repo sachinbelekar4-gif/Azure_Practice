@@ -1,0 +1,33 @@
+{
+	"name": "Store_proedure_only_activity",
+	"properties": {
+		"activities": [
+			{
+				"name": "Store_procedure_only_activity",
+				"type": "SqlServerStoredProcedure",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"storedProcedureName": "[dbo].[p_update_product_data]"
+				},
+				"linkedServiceName": {
+					"referenceName": "AzureSqlDatabaseLS",
+					"type": "LinkedServiceReference"
+				}
+			}
+		],
+		"folder": {
+			"name": "Azure Practice_SB/Store_procedure_only_Activity"
+		},
+		"annotations": [],
+		"lastPublishTime": "2026-12-04T02:47:46Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

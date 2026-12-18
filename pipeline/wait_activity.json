@@ -1,0 +1,19 @@
+{
+	"name": "wait_activity",
+	"properties": {
+		"activities": [
+			{
+				"name": "Wait1",
+				"type": "Wait",
+				"dependsOn": [],
+				"userProperties": [],
+				"typeProperties": {
+					"waitTimeInSeconds": 10
+				}
+			}
+		],
+		"annotations": [],
+		"lastPublishTime": "2026-12-16T11:29:05Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

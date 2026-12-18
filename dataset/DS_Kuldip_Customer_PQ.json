@@ -1,0 +1,25 @@
+{
+	"name": "DS_Kuldip_Customer_PQ",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Kuldip_AzureDataLakeStorage",
+			"type": "LinkedServiceReference"
+		},
+		"folder": {
+			"name": "DS_Kuldip"
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "customers.parquet",
+				"folderPath": "metadata",
+				"fileSystem": "kuldip"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

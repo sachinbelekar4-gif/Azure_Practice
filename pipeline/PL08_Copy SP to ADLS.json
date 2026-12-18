@@ -1,0 +1,73 @@
+{
+	"name": "PL08_Copy SP to ADLS",
+	"properties": {
+		"activities": [
+			{
+				"name": "Copy data from SP to ADLS",
+				"type": "Copy",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"source": {
+						"type": "AzureSqlSource",
+						"sqlReaderStoredProcedureName": "[dbo].[usp_getDailyOrderData]",
+						"storedProcedureParameters": {
+							"Date": {
+								"type": "DateTime",
+								"value": {
+									"value": "@formatDateTime('2008-06-01T00:00:00Z', 'yyyy-MM-ddTHH:mm:ss')",
+									"type": "Expression"
+								}
+							}
+						},
+						"queryTimeout": "02:00:00",
+						"partitionOption": "None"
+					},
+					"sink": {
+						"type": "ParquetSink",
+						"storeSettings": {
+							"type": "AzureBlobFSWriteSettings"
+						},
+						"formatSettings": {
+							"type": "ParquetWriteSettings"
+						}
+					},
+					"enableStaging": false,
+					"translator": {
+						"type": "TabularTranslator",
+						"typeConversion": true,
+						"typeConversionSettings": {
+							"allowDataTruncation": true,
+							"treatBooleanAsNumber": false
+						}
+					}
+				},
+				"inputs": [
+					{
+						"referenceName": "DS_AzureSQL_Generic",
+						"type": "DatasetReference"
+					}
+				],
+				"outputs": [
+					{
+						"referenceName": "DS_kuldip_SInk_Order_PQ",
+						"type": "DatasetReference"
+					}
+				]
+			}
+		],
+		"folder": {
+			"name": "Kuldip_Morning Batch"
+		},
+		"annotations": [],
+		"lastPublishTime": "2026-12-08T16:46:31Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

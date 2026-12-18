@@ -1,0 +1,41 @@
+{
+	"name": "Shailesh_OnPremSource",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Shailesh_SHIR_LS",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": [
+			{
+				"name": "EmployeeID",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "EmployeeName",
+				"type": "varchar"
+			},
+			{
+				"name": "Department",
+				"type": "varchar"
+			},
+			{
+				"name": "Salary",
+				"type": "decimal",
+				"precision": 10,
+				"scale": 2
+			},
+			{
+				"name": "JoiningDate",
+				"type": "date"
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "Shailesh_Employees"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

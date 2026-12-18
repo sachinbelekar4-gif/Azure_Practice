@@ -1,0 +1,20 @@
+{
+	"name": "MetadataDrivenCopyTask_ro9_ControlDS",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Manoj_AzureSqlDatabaseLS",
+			"type": "LinkedServiceReference"
+		},
+		"folder": {
+			"name": "MetadataDrivenCopyTask_ro9_20261215"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [],
+		"typeProperties": {
+			"schema": "SalesLT",
+			"table": "MainControlTable_ro9"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

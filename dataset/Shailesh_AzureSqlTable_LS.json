@@ -1,0 +1,41 @@
+{
+	"name": "Shailesh_AzureSqlTable_LS",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Shailesh_Azure_sql_db_copy",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "EmployeeID",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "EmployeeName",
+				"type": "varchar"
+			},
+			{
+				"name": "Department",
+				"type": "varchar"
+			},
+			{
+				"name": "Salary",
+				"type": "decimal",
+				"precision": 10,
+				"scale": 2
+			},
+			{
+				"name": "JoiningDate",
+				"type": "date"
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "VehicleMaintenance_Copy"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

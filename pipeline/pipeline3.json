@@ -1,0 +1,57 @@
+{
+	"name": "pipeline3",
+	"properties": {
+		"activities": [
+			{
+				"name": "Stored procedure1",
+				"type": "SqlServerStoredProcedure",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"storedProcedureName": "[dbo].[usp_update_daily_orders_data]",
+					"storedProcedureParameters": {
+						"NewUnitPrice": {
+							"value": {
+								"value": "@pipeline().parameters.UpdatedPrice",
+								"type": "Expression"
+							},
+							"type": "Decimal"
+						},
+						"SalesOrderDetailID": {
+							"value": {
+								"value": "@pipeline().parameters.Id",
+								"type": "Expression"
+							},
+							"type": "Int32"
+						}
+					}
+				},
+				"linkedServiceName": {
+					"referenceName": "AzureSqlDatabaseLS",
+					"type": "LinkedServiceReference"
+				}
+			}
+		],
+		"parameters": {
+			"UpdatedPrice": {
+				"type": "string"
+			},
+			"Id": {
+				"type": "string"
+			}
+		},
+		"folder": {
+			"name": "MainFolder"
+		},
+		"annotations": [],
+		"lastPublishTime": "2026-12-03T02:42:07Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

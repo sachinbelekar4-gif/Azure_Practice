@@ -55,8 +55,11 @@
 				]
 			}
 		],
+		"folder": {
+			"name": "Paru_pipelines"
+		},
 		"annotations": [],
-		"lastPublishTime": "2026-11-26T08:05:25Z"
+		"lastPublishTime": "2026-11-27T09:11:24Z"
 	},
 	"type": "Microsoft.DataFactory/factories/pipelines"
 }

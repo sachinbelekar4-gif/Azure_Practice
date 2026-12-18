@@ -61,8 +61,11 @@
 				]
 			}
 		],
+		"folder": {
+			"name": "Prateek"
+		},
 		"annotations": [],
-		"lastPublishTime": "2026-11-22T18:17:57Z"
+		"lastPublishTime": "2026-12-01T08:44:35Z"
 	},
 	"type": "Microsoft.DataFactory/factories/pipelines"
 }

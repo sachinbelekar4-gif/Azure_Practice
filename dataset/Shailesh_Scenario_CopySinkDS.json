@@ -1,0 +1,41 @@
+{
+	"name": "Shailesh_Scenario_CopySinkDS",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureSqlDatabaseLS",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "MaintenanceID",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "VehicleName",
+				"type": "varchar"
+			},
+			{
+				"name": "MaintenanceType",
+				"type": "varchar"
+			},
+			{
+				"name": "MaintenanceCost",
+				"type": "decimal",
+				"precision": 10,
+				"scale": 2
+			},
+			{
+				"name": "MaintenanceDate",
+				"type": "date"
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "New_VehicleMaintenance"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

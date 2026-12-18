@@ -1,0 +1,17 @@
+{
+	"name": "sai_controltbl_AzureSqlTable",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "sai_AzureSqlDatabaseLS",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "ControlTable"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

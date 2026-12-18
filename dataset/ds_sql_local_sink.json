@@ -1,0 +1,74 @@
+{
+	"name": "ds_sql_local_sink",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_SHIRSB_Sql_server",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": [
+			{
+				"name": "lastrun",
+				"type": "datetime",
+				"precision": 23,
+				"scale": 3
+			},
+			{
+				"name": "cpu_busy",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "io_busy",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "idle",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "pack_received",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "pack_sent",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "connections",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "pack_errors",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "total_read",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "total_write",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "total_errors",
+				"type": "int",
+				"precision": 10
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "spt_monitor_new"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

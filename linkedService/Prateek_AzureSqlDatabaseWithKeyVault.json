@@ -1,0 +1,25 @@
+{
+	"name": "Prateek_AzureSqlDatabaseWithKeyVault",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "mydevserver001.database.windows.net",
+			"database": "AdventureWorks",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "dbadmin",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "Prateek_AzureKeyVault",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "dbadmindatabasecreds",
+				"secretVersion": "4915900995fc450787652889fd6f92d9"
+			}
+		}
+	}
+}

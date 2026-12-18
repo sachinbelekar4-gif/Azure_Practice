@@ -1,0 +1,57 @@
+{
+	"name": "UpdatethruSP",
+	"properties": {
+		"activities": [
+			{
+				"name": "Stored procedure1",
+				"type": "SqlServerStoredProcedure",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"storedProcedureName": "[dbo].[USP_UPDATE_PRODUCTLISTPRICE]",
+					"storedProcedureParameters": {
+						"LISTPRICE": {
+							"value": {
+								"value": "@pipeline().parameters.ListPrice",
+								"type": "Expression"
+							},
+							"type": "Decimal"
+						},
+						"PRODUCTID": {
+							"value": {
+								"value": "@pipeline().parameters.PID",
+								"type": "Expression"
+							},
+							"type": "Int32"
+						}
+					}
+				},
+				"linkedServiceName": {
+					"referenceName": "AzureSqlDatabaseLS",
+					"type": "LinkedServiceReference"
+				}
+			}
+		],
+		"parameters": {
+			"PID": {
+				"type": "int"
+			},
+			"ListPrice": {
+				"type": "int"
+			}
+		},
+		"folder": {
+			"name": "Manoj_Pipeline"
+		},
+		"annotations": [],
+		"lastPublishTime": "2026-12-10T15:26:03Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

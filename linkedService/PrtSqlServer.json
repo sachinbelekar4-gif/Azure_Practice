@@ -1,0 +1,21 @@
+{
+	"name": "PrtSqlServer",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "localhost\\MSSQLSERVER01",
+			"database": "adventureworks",
+			"encrypt": "mandatory",
+			"trustServerCertificate": true,
+			"authenticationType": "SQL",
+			"userName": "prateek123",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI0MzMwM2ZiMy1hNDhhLTRiMzAtOWU0Mi01YTVkZjVkODI5MmUiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "PrtSHIR",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

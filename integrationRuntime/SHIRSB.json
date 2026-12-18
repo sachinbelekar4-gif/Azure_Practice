@@ -1,0 +1,7 @@
+{
+	"name": "SHIRSB",
+	"properties": {
+		"type": "SelfHosted",
+		"description": "Self hosted IR"
+	}
+}

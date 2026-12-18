@@ -1,0 +1,30 @@
+{
+	"name": "ds_empone",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "linkedservicesql_A",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "sno",
+				"type": "nvarchar"
+			},
+			{
+				"name": "sname",
+				"type": "nvarchar"
+			},
+			{
+				"name": "sal",
+				"type": "nvarchar"
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "emp1"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

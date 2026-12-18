@@ -61,8 +61,11 @@
 				]
 			}
 		],
+		"folder": {
+			"name": "Snigdha"
+		},
 		"annotations": [],
-		"lastPublishTime": "2026-11-23T10:23:39Z"
+		"lastPublishTime": "2026-11-27T14:35:28Z"
 	},
 	"type": "Microsoft.DataFactory/factories/pipelines"
 }

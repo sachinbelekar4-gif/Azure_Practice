@@ -1,0 +1,16 @@
+{
+	"name": "Prateek_DS_RestAPISource",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Prateek_RestServiceLS",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "RestResource",
+		"typeProperties": {
+			"relativeUrl": "users"
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

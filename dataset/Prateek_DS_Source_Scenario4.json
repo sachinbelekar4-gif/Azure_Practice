@@ -1,0 +1,53 @@
+{
+	"name": "Prateek_DS_Source_Scenario4",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureDataLakeStorageLS",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@item().name",
+					"type": "Expression"
+				},
+				"folderPath": "Same Schema Scenario",
+				"fileSystem": "prt-source"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "col1",
+				"type": "String"
+			},
+			{
+				"name": "col2",
+				"type": "String"
+			},
+			{
+				"name": "col3",
+				"type": "String"
+			},
+			{
+				"name": "col4",
+				"type": "String"
+			},
+			{
+				"name": "col5",
+				"type": "String"
+			},
+			{
+				"name": "col6",
+				"type": "String"
+			}
+		]
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

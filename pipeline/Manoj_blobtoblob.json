@@ -62,8 +62,11 @@
 				]
 			}
 		],
+		"folder": {
+			"name": "Manoj_Pipeline"
+		},
 		"annotations": [],
-		"lastPublishTime": "2026-11-21T14:53:40Z"
+		"lastPublishTime": "2026-11-27T15:18:25Z"
 	},
 	"type": "Microsoft.DataFactory/factories/pipelines"
 }
